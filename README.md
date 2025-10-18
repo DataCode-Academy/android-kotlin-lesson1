@@ -2,6 +2,13 @@
 
 A beginner-friendly Android app demonstrating fundamental Jetpack Compose concepts including state management, event handling, and Material 3 components.
 
+## 📸 Screenshots
+
+<p align="center">
+  <img src="screenshot/Screenshot_20251018_202249_AndroidKotlinLesson1.jpg" width="300" alt="Counter App Main Screen"/>
+  <img src="screenshot/Screenshot_20251018_202256_AndroidKotlinLesson1.jpg" width="300" alt="Counter App with Snackbar"/>
+</p>
+
 ## 📱 What This App Does
 
 This is a simple counter application that:
@@ -197,4 +204,3 @@ This is an educational project. Feel free to use and modify for learning purpose
 **Happy Coding! 🚀**
 
 Questions? Review the code comments in `MainActivity.kt` for inline explanations.
-
